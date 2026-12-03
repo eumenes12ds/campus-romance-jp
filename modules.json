@@ -1,0 +1,198 @@
+[
+  {
+    "upstream": "https://testingcf.jsdelivr.net/npm/@babel/runtime@7.29.15/helpers/defineProperty/+esm",
+    "path": "vendor/0408a62892ee874ee832dd.js",
+    "version": "7.29.15",
+    "upstreamSha256": "ad5c88e94c44a1172e8222a711f77fc99c9bd9266dd6d91ba0da6ed7d03328c0",
+    "sha256": "33140ab5c18833fca44ead6ba406f0fe81d02e70b8d237de3af630f735c8fde1"
+  },
+  {
+    "upstream": "https://testingcf.jsdelivr.net/npm/jsonrepair@3.15.0/+esm",
+    "path": "vendor/0b90418a01d73f91559e00.js",
+    "version": "3.15.0",
+    "upstreamSha256": "d74e6d2d78d2b12a8b32482657f5efa7691d09534551eb700a32ee741ffba362",
+    "sha256": "c3d7c68491b85903a2a5fbfc846a7cff46a5a9435bf43a3e164e743517f8d269"
+  },
+  {
+    "upstream": "https://testingcf.jsdelivr.net/npm/perfect-debounce/+esm",
+    "path": "vendor/0c219631926a4cbcc461b8.js",
+    "version": "2.1.0",
+    "upstreamSha256": "d33f81fc9623faca1b5c43190c034abafd2dce3e603028dd8b1f8bb266aaafcb",
+    "sha256": "7f1a14751ff296f4b4a9442e22ef12810f05213836800f9cdf972174119f9555"
+  },
+  {
+    "upstream": "https://testingcf.jsdelivr.net/npm/escape-latex@1.2.0/+esm",
+    "path": "vendor/11b53fec3cefbb306640fb.js",
+    "version": "1.2.0",
+    "upstreamSha256": "2f53a679867f4ab8eae49b93671bd7ef11e39027808a8ad4b2fea783d3064eda",
+    "sha256": "8b951af89eddcac0391bce9571df46b528f904ad1f0abe1768ebabe6b2303757"
+  },
+  {
+    "upstream": "https://testingcf.jsdelivr.net/npm/klona@2.0.6/+esm",
+    "path": "vendor/1de46fb58e87eb049ea2b7.js",
+    "version": "2.0.6",
+    "upstreamSha256": "e6bb95d703905b5d1eed18561ba26568159f383f4b1f7a351de864c26ce8366b",
+    "sha256": "56d1d835d648f09fcbb1bbb9b4c9e363cacf9cd6e70d1b578da6c29ca6cc7582"
+  },
+  {
+    "upstream": "https://testingcf.jsdelivr.net/npm/zod/v4/core/+esm",
+    "path": "vendor/34b445af0a4e2b3206ea67.js",
+    "version": "4.6.7",
+    "upstreamSha256": "3093efb58b58ea6fd40094315a333a23d55dbf7433af5ff95b3831e1e40525f1",
+    "sha256": "53b8386f866da0aa75a2f632926d5464af49ee318328ba616a7ab2c77f0f07fb"
+  },
+  {
+    "upstream": "https://testingcf.jsdelivr.net/npm/jsonrepair/+esm",
+    "path": "vendor/3c7c7792367063729f206e.js",
+    "version": "3.15.0",
+    "upstreamSha256": "d74e6d2d78d2b12a8b32482657f5efa7691d09534551eb700a32ee741ffba362",
+    "sha256": "c3d7c68491b85903a2a5fbfc846a7cff46a5a9435bf43a3e164e743517f8d269"
+  },
+  {
+    "upstream": "https://testingcf.jsdelivr.net/npm/@babel/runtime@7.29.15/helpers/extends/+esm",
+    "path": "vendor/3cebf9be079a8c66d39b2a.js",
+    "version": "7.29.15",
+    "upstreamSha256": "912941af8200ec4ac5d8a3ea2414129b4dbeae719f4fd5d0427b28292f241da4",
+    "sha256": "b2fcb4512cb58e7b355cd37f71d2b666bb87c7c7400974825c019ac87a2b3d53"
+  },
+  {
+    "upstream": "https://testingcf.jsdelivr.net/npm/json5/+esm",
+    "path": "vendor/4067dc802db61d13b66586.js",
+    "version": "2.2.3",
+    "upstreamSha256": "39805a3d9701b8ed20e892ccf86223f928382aa17edfc2361e6c5c76a473d3b2",
+    "sha256": "1f146fe23a4db0e8d6be2638d67b1d78492028e7c8c487504c01e0849fcfaa1e"
+  },
+  {
+    "upstream": "https://testingcf.jsdelivr.net/npm/decimal.js@10.6.0/+esm",
+    "path": "vendor/4d80640c12efef3a1e325b.js",
+    "version": "10.6.0",
+    "upstreamSha256": "a969cf2e76c317b9daf06d5277bdbb0bda6a3c81003665ce50ae2a93dfbbdfaa",
+    "sha256": "6b51c1c05bb3361472084b0ca4f096611a010a76ae2c78be6efbac4e848f1d55"
+  },
+  {
+    "upstream": "https://testingcf.jsdelivr.net/npm/@intlify/message-compiler@11.4.25/+esm",
+    "path": "vendor/69443e8f2992fde79ca273.js",
+    "version": "11.4.25",
+    "upstreamSha256": "ffa7460fa13f3b8786988f962592e5a32dd8a83511f086973f321646fabc213e",
+    "sha256": "4b2683fdca89e6c5345f2776ea9cb70e5f327fb89c83cc660d29e4beada20a26"
+  },
+  {
+    "upstream": "https://testingcf.jsdelivr.net/npm/@babel/runtime@7.29.15/helpers/slicedToArray/+esm",
+    "path": "vendor/6c7809c2dd9bf815bf60f6.js",
+    "version": "7.29.15",
+    "upstreamSha256": "77b9a5272bdb469b9c3c0636435351e65e916d7ad15ceac09b5ea3bcc1d9fc17",
+    "sha256": "41b8a06ffb6ff5e1559166113a14bb6859a075aa294872a5d2629177d52d0120"
+  },
+  {
+    "upstream": "https://testingcf.jsdelivr.net/npm/typed-function@4.2.1/+esm",
+    "path": "vendor/6fe72b5528e025eaefa54f.js",
+    "version": "4.2.1",
+    "upstreamSha256": "22b509711e8d988418a9d252ac025b0ded0acb6ab23a3edb4e7353e75751be2b",
+    "sha256": "706b5210bcd9c817d43204e8a5398999fbb1942c8f79fa04c826610a6ab60361"
+  },
+  {
+    "upstream": "https://testingcf.jsdelivr.net/npm/mathjs/+esm",
+    "path": "vendor/736ffcf8174366651bec38.js",
+    "version": "15.3.0",
+    "upstreamSha256": "e4100b6f5b7f42e3e08095f70275f3f8e9cc2932dd230d46350bb129bc19144a",
+    "sha256": "f1c09b2e92fb404c4be0f97c7b7f74eac246a56c2f1f4c4a459afb0f4f72216a"
+  },
+  {
+    "upstream": "https://testingcf.jsdelivr.net/npm/@intlify/shared/+esm",
+    "path": "vendor/73fefb391a8423a1bc96cf.js",
+    "version": "11.4.25",
+    "upstreamSha256": "85822d5ee65b5dad5e46d7b3a824ba6fefc199a0ebaef7a2c6a75a0d66267a2a",
+    "sha256": "00837f3c8e8b9724ccd8e0afdc0fbc0c18a4417e7734cf7105c4164ca3dbfd96"
+  },
+  {
+    "upstream": "https://testingcf.jsdelivr.net/npm/compare-versions@6.1.1/+esm",
+    "path": "vendor/79316a62dd5f1afcbbf17d.js",
+    "version": "6.1.1",
+    "upstreamSha256": "72aca95e36fb70155e5f43546fe668c010fe82fd13e5a45d39427b26fed0a6f6",
+    "sha256": "9c562db00d33108ea99e755e29bc20d8e9f72bb18f6b0b5938f5eeedb52e260f"
+  },
+  {
+    "upstream": "https://testingcf.jsdelivr.net/npm/javascript-natural-sort@0.7.1/+esm",
+    "path": "vendor/80e5a7b4c056181e21de4a.js",
+    "version": "0.7.1",
+    "upstreamSha256": "8c35c7db497edbd016a087f02e65118f4c07e75ab1785561cf78de6446f6a3f9",
+    "sha256": "d66f0f83cdcaec87e28a4410acc090a4b0804072f75c1e4002d55a5511e8a439"
+  },
+  {
+    "upstream": "https://testingcf.jsdelivr.net/npm/compare-versions/+esm",
+    "path": "vendor/83b186a3f9078165d3386e.js",
+    "version": "6.1.1",
+    "upstreamSha256": "72aca95e36fb70155e5f43546fe668c010fe82fd13e5a45d39427b26fed0a6f6",
+    "sha256": "9c562db00d33108ea99e755e29bc20d8e9f72bb18f6b0b5938f5eeedb52e260f"
+  },
+  {
+    "upstream": "https://testingcf.jsdelivr.net/npm/birpc/+esm",
+    "path": "vendor/84606a03b32e1bb7be5589.js",
+    "version": "4.2.0",
+    "upstreamSha256": "dd1c080a0fe011739f7ad289055dedccf0714b3bbf91e4ffa3a63851b3b91cfe",
+    "sha256": "58e3b130023dcd93641f0d86afd82560a0926f8e40416858abd673ef849f8c31"
+  },
+  {
+    "upstream": "https://testingcf.jsdelivr.net/npm/@intlify/core-base/+esm",
+    "path": "vendor/857ab6a12acd12334bd7e6.js",
+    "version": "11.4.25",
+    "upstreamSha256": "95c9eb6421f2fac2e03e197f0f75aea864b8f1e9a62ccfa4a4b45157023d7602",
+    "sha256": "5cc1b8d694c6f70463400bfca7a331f3a79e563011893ae67ab529b14ca6dff7"
+  },
+  {
+    "upstream": "https://testingcf.jsdelivr.net/npm/fraction.js@5.2.1/+esm",
+    "path": "vendor/a1fa0cd096ec358d8e9a08.js",
+    "version": "5.2.1",
+    "upstreamSha256": "5acbcb1283c77ed1282542d64791a877bdbfed03b422cb22e2a95c30b86c740a",
+    "sha256": "caf1af12638131da4c3a2868b66dab0e31dfea9727e0d77428b8e4a8d9627866"
+  },
+  {
+    "upstream": "https://testingcf.jsdelivr.net/npm/seedrandom@3.0.5/+esm",
+    "path": "vendor/aab5c8a1fb17d33a33e6d5.js",
+    "version": "3.0.5",
+    "upstreamSha256": "bff06d8dbe428efed7c3f061399890de74b6afddab70344e4b68a95055744d48",
+    "sha256": "31bccf44c7f82c2034e2144f3825c1b3837715fad6f4857b7be8ca4c11d34bda"
+  },
+  {
+    "upstream": "https://testingcf.jsdelivr.net/npm/json5@2.2.3/+esm",
+    "path": "vendor/b0d644ab07043b62c59247.js",
+    "version": "2.2.3",
+    "upstreamSha256": "39805a3d9701b8ed20e892ccf86223f928382aa17edfc2361e6c5c76a473d3b2",
+    "sha256": "1f146fe23a4db0e8d6be2638d67b1d78492028e7c8c487504c01e0849fcfaa1e"
+  },
+  {
+    "upstream": "https://testingcf.jsdelivr.net/npm/klona/+esm",
+    "path": "vendor/bbebd2a5b26fbc18b65c6a.js",
+    "version": "2.0.6",
+    "upstreamSha256": "e6bb95d703905b5d1eed18561ba26568159f383f4b1f7a351de864c26ce8366b",
+    "sha256": "56d1d835d648f09fcbb1bbb9b4c9e363cacf9cd6e70d1b578da6c29ca6cc7582"
+  },
+  {
+    "upstream": "https://testingcf.jsdelivr.net/npm/@intlify/shared@11.4.25/+esm",
+    "path": "vendor/cc9f64004aea31f5fba0f3.js",
+    "version": "11.4.25",
+    "upstreamSha256": "85822d5ee65b5dad5e46d7b3a824ba6fefc199a0ebaef7a2c6a75a0d66267a2a",
+    "sha256": "00837f3c8e8b9724ccd8e0afdc0fbc0c18a4417e7734cf7105c4164ca3dbfd96"
+  },
+  {
+    "upstream": "https://testingcf.jsdelivr.net/npm/complex.js@2.4.2/+esm",
+    "path": "vendor/de336975ca5c0e9719909c.js",
+    "version": "2.4.2",
+    "upstreamSha256": "acf5521475f79356e41782f1bcd7f01f595f1aa854ff7a6434b1e10d8e2825af",
+    "sha256": "0fa179c6203bd24e8809737a24c77765cd1551120653cda55bd98240c1fbc344"
+  },
+  {
+    "upstream": "https://testingcf.jsdelivr.net/npm/tiny-emitter@2.1.0/+esm",
+    "path": "vendor/e38d2d8ba49473ce0bb744.js",
+    "version": "2.1.0",
+    "upstreamSha256": "0a23e30943430ad037b6b144f01d6fcb6fb38c8eff8610dcfa1354e274f0c9ae",
+    "sha256": "ace256cfcb60e0b1ea695431675ccce173bd11ccb3bdd0ae033045f248e5d8f0"
+  },
+  {
+    "upstream": "https://testingcf.jsdelivr.net/npm/hookable/+esm",
+    "path": "vendor/f464df9e4e19ec17c92010.js",
+    "version": "6.1.2",
+    "upstreamSha256": "86b436971019c84db6f4ba19410681a2268f05593fef07083e9290cf1a0b1674",
+    "sha256": "e80a1baace38b222ebeb5f2540ed67018596e0139338efbe9acf62fc9c20d76e"
+  }
+]
