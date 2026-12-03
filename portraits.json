@@ -3470,5 +3470,243 @@
     "sha256": "68d98b9d4664eea9fdc322afa99a226d3171001eb7c75adb56b14f05de3c5610",
     "bytes": 1005670,
     "sourceSha256": "68d98b9d4664eea9fdc322afa99a226d3171001eb7c75adb56b14f05de3c5610"
+  },
+  {
+    "path": "images/heart-portraits/uid-205/uid-205-lover-02.png",
+    "origin": "https://cdn.jsdelivr.net/gh/zhh115414/campus-romance-media-02@066ff7a24210ade29c79124c7330d21836125577/images/heart-portraits/uid-205/uid-205-lover-02.png",
+    "sha256": "24457fff500c366a04b203a3f4530360f467009348d143860ed9d5ad1264b088",
+    "bytes": 1162333,
+    "sourceSha256": "24457fff500c366a04b203a3f4530360f467009348d143860ed9d5ad1264b088"
+  },
+  {
+    "path": "images/heart-portraits/saekano/katou-megumi/megumi-ambiguous-03.png",
+    "origin": "https://cdn.jsdelivr.net/gh/zhh115414/campus-romance-media-02@37cef4991cdb0ef9f76e34c9bae5c26e9afa21d1/images/heart-portraits/saekano/katou-megumi/megumi-ambiguous-03.png",
+    "sha256": "2c01271e4311cf522b22cf2397f64d77af22dbe5b9718a9e0c0dde3b52e64b1c",
+    "bytes": 576346,
+    "sourceSha256": "2c01271e4311cf522b22cf2397f64d77af22dbe5b9718a9e0c0dde3b52e64b1c"
+  },
+  {
+    "path": "images/heart-portraits/uid-4310/4310-ambiguous.png",
+    "origin": "https://cdn.jsdelivr.net/gh/zhh115414/campus-romance-media-02@481852c380c6fdfa741fd811c64772b04da0c107/images/heart-portraits/uid-4310/4310-ambiguous.png",
+    "sha256": "efbb29397ff52e83127bd292b1733aa63ada82d5bd233a2c396e84717da1424c",
+    "bytes": 1289357,
+    "sourceSha256": "efbb29397ff52e83127bd292b1733aa63ada82d5bd233a2c396e84717da1424c"
+  },
+  {
+    "path": "images/heart-portraits/uid-205/uid-205-lover.png",
+    "origin": "https://cdn.jsdelivr.net/gh/zhh115414/campus-romance-media-02@4c51048ed1b2eab2cd2b29ada6c111b20128add6/images/heart-portraits/uid-205/uid-205-lover.png",
+    "sha256": "c9a78c64842a3e52299c2822738412d76c7c1c5abe7f9f443f708c0a4b39eaa2",
+    "bytes": 1503020,
+    "sourceSha256": "c9a78c64842a3e52299c2822738412d76c7c1c5abe7f9f443f708c0a4b39eaa2"
+  },
+  {
+    "path": "images/heart-portraits/kaguya/fujiwara-chika/chika-ambiguous-02.png",
+    "origin": "https://cdn.jsdelivr.net/gh/zhh115414/campus-romance-media-02@5f36368c1eb5d7aaae2e2b7b3b0a97a20721f0ff/images/heart-portraits/kaguya/fujiwara-chika/chika-ambiguous-02.png",
+    "sha256": "875922870be238d5ef66f56f7cac36f5e953ffeb937118d21e5b769af4ab3505",
+    "bytes": 1261887,
+    "sourceSha256": "875922870be238d5ef66f56f7cac36f5e953ffeb937118d21e5b769af4ab3505"
+  },
+  {
+    "path": "images/heart-portraits/gotoubun/nakano-ichika/ichika-ambiguous-02.png",
+    "origin": "https://cdn.jsdelivr.net/gh/zhh115414/campus-romance-media-02@74a0de8da53c36bd38e21aabd7ad1bba5072cc11/images/heart-portraits/gotoubun/nakano-ichika/ichika-ambiguous-02.png",
+    "sha256": "056a325a095ceca1c5bfcb3d958a0e6647c83bbdaad337193b231cda964991cc",
+    "bytes": 784006,
+    "sourceSha256": "056a325a095ceca1c5bfcb3d958a0e6647c83bbdaad337193b231cda964991cc"
+  },
+  {
+    "path": "images/heart-portraits/uid-4510/4510-lover.png",
+    "origin": "https://cdn.jsdelivr.net/gh/zhh115414/campus-romance-media-02@82c154c54b0c9b863cd82d04174765264b281bc7/images/heart-portraits/uid-4510/4510-lover.png",
+    "sha256": "28b22fb6eada6a3bc1ae1f73ae1fc2e45083820c5d0cccdddf675a294db06c78",
+    "bytes": 1324121,
+    "sourceSha256": "28b22fb6eada6a3bc1ae1f73ae1fc2e45083820c5d0cccdddf675a294db06c78"
+  },
+  {
+    "path": "images/heart-portraits/saekano/kousaka-akane/akane-lover.png",
+    "origin": "https://cdn.jsdelivr.net/gh/zhh115414/campus-romance-media-02@90fc65baec62ef7cd5e355f0885cb27d16981724/images/heart-portraits/saekano/kousaka-akane/akane-lover.png",
+    "sha256": "5681291607792b1d60d89339f936deece928de84541c23d1152d668d6546fbf5",
+    "bytes": 1152751,
+    "sourceSha256": "5681291607792b1d60d89339f936deece928de84541c23d1152d668d6546fbf5"
+  },
+  {
+    "path": "images/heart-portraits/uid-4511/4511-ambiguous-02.png",
+    "origin": "https://cdn.jsdelivr.net/gh/zhh115414/campus-romance-media-02@9b227d9d16b2fd81eeb5baa92e908218badddace/images/heart-portraits/uid-4511/4511-ambiguous-02.png",
+    "sha256": "b02b5886b59cd126a3bad554fe27be8aa720e4055512f9e2987824c0d32c7c78",
+    "bytes": 1445496,
+    "sourceSha256": "b02b5886b59cd126a3bad554fe27be8aa720e4055512f9e2987824c0d32c7c78"
+  },
+  {
+    "path": "images/heart-portraits/uid-4510/4510-friend.png",
+    "origin": "https://cdn.jsdelivr.net/gh/zhh115414/campus-romance-media-02@9b2db480b49daf674632efdd4d6b54cca9603eea/images/heart-portraits/uid-4510/4510-friend.png",
+    "sha256": "a34dcbf72fee4527e8c3f716e6904ad959bd3dbf1357246c7868fc8a65ce8a14",
+    "bytes": 1270426,
+    "sourceSha256": "a34dcbf72fee4527e8c3f716e6904ad959bd3dbf1357246c7868fc8a65ce8a14"
+  },
+  {
+    "path": "images/heart-portraits/saekano/sawamura-eriri/eriri-ambiguous-02.png",
+    "origin": "https://cdn.jsdelivr.net/gh/zhh115414/campus-romance-media-02@a2287b5fcf24840a43d5c91aaf252ba50154d39b/images/heart-portraits/saekano/sawamura-eriri/eriri-ambiguous-02.png",
+    "sha256": "6bb8585528557d2c3648ee74c3922626bfbc6e5e57570094411fe0c37e5f4cb8",
+    "bytes": 889599,
+    "sourceSha256": "6bb8585528557d2c3648ee74c3922626bfbc6e5e57570094411fe0c37e5f4cb8"
+  },
+  {
+    "path": "images/heart-portraits/uid-4510/4510-ambiguous-02.png",
+    "origin": "https://cdn.jsdelivr.net/gh/zhh115414/campus-romance-media-02@a6ae644e4f97fb3d0136ee65863cc2ef233fab27/images/heart-portraits/uid-4510/4510-ambiguous-02.png",
+    "sha256": "05d040ca9bd169d270b00c52e766b1d981831d675f1f80965e9bcae396b616eb",
+    "bytes": 1463602,
+    "sourceSha256": "05d040ca9bd169d270b00c52e766b1d981831d675f1f80965e9bcae396b616eb"
+  },
+  {
+    "path": "images/heart-portraits/uid-3953/20261111/uid-3953-friend-03.png",
+    "origin": "https://cdn.jsdelivr.net/gh/zhh115414/campus-romance-media-02@aabe37aaa84de886fad23d3b3070049ae05f5f0d/images/heart-portraits/uid-3953/20261111/uid-3953-friend-03.png",
+    "sha256": "c7c9b0ff5d83081b93513964472c3fb453fa189404bb02a438c5e7bee54d69cc",
+    "bytes": 1396098,
+    "sourceSha256": "c7c9b0ff5d83081b93513964472c3fb453fa189404bb02a438c5e7bee54d69cc"
+  },
+  {
+    "path": "images/heart-portraits/uid-3953/20261111/uid-3953-true-02.png",
+    "origin": "https://cdn.jsdelivr.net/gh/zhh115414/campus-romance-media-02@aabe37aaa84de886fad23d3b3070049ae05f5f0d/images/heart-portraits/uid-3953/20261111/uid-3953-true-02.png",
+    "sha256": "58ce038b428066a4bf1bea52cfedc5b062fdba9567adc68d35678a1e40eb741b",
+    "bytes": 1687015,
+    "sourceSha256": "58ce038b428066a4bf1bea52cfedc5b062fdba9567adc68d35678a1e40eb741b"
+  },
+  {
+    "path": "images/heart-portraits/uid-3954/20261111/uid-3954-friend-02.png",
+    "origin": "https://cdn.jsdelivr.net/gh/zhh115414/campus-romance-media-02@aabe37aaa84de886fad23d3b3070049ae05f5f0d/images/heart-portraits/uid-3954/20261111/uid-3954-friend-02.png",
+    "sha256": "643e203e1ffcc2767669171f3f5d666f4de75c9b4c38f52dfad5d2221d74b040",
+    "bytes": 1375820,
+    "sourceSha256": "643e203e1ffcc2767669171f3f5d666f4de75c9b4c38f52dfad5d2221d74b040"
+  },
+  {
+    "path": "images/heart-portraits/uid-3954/20261111/uid-3954-true.png",
+    "origin": "https://cdn.jsdelivr.net/gh/zhh115414/campus-romance-media-02@aabe37aaa84de886fad23d3b3070049ae05f5f0d/images/heart-portraits/uid-3954/20261111/uid-3954-true.png",
+    "sha256": "244883347eacf16c28a3221af63d4c53511bce98c44fd0b848d7732c92bccea3",
+    "bytes": 1424543,
+    "sourceSha256": "244883347eacf16c28a3221af63d4c53511bce98c44fd0b848d7732c92bccea3"
+  },
+  {
+    "path": "images/heart-portraits/uid-3955/20261111/uid-3955-friend-03.png",
+    "origin": "https://cdn.jsdelivr.net/gh/zhh115414/campus-romance-media-02@aabe37aaa84de886fad23d3b3070049ae05f5f0d/images/heart-portraits/uid-3955/20261111/uid-3955-friend-03.png",
+    "sha256": "e3b3401cecaaef607ce384f67ea63455e1e07972e2a587e06e266120fcf8069d",
+    "bytes": 1393162,
+    "sourceSha256": "e3b3401cecaaef607ce384f67ea63455e1e07972e2a587e06e266120fcf8069d"
+  },
+  {
+    "path": "images/heart-portraits/uid-3955/20261111/uid-3955-true-03.png",
+    "origin": "https://cdn.jsdelivr.net/gh/zhh115414/campus-romance-media-02@aabe37aaa84de886fad23d3b3070049ae05f5f0d/images/heart-portraits/uid-3955/20261111/uid-3955-true-03.png",
+    "sha256": "93f14da9203b182b1e9a12bc59893430d8dd81df6a39491593925b5483ee297d",
+    "bytes": 1365397,
+    "sourceSha256": "93f14da9203b182b1e9a12bc59893430d8dd81df6a39491593925b5483ee297d"
+  },
+  {
+    "path": "images/heart-portraits/uid-4511/4511-friend-02.png",
+    "origin": "https://cdn.jsdelivr.net/gh/zhh115414/campus-romance-media-02@ba8bf5d1f29ec27839ac217d7d5fb105029e146b/images/heart-portraits/uid-4511/4511-friend-02.png",
+    "sha256": "006146b1dbb3adcc52ac47f1cc99b3154dc57bdb871b8c1d42ca847d2e87c293",
+    "bytes": 1493842,
+    "sourceSha256": "006146b1dbb3adcc52ac47f1cc99b3154dc57bdb871b8c1d42ca847d2e87c293"
+  },
+  {
+    "path": "images/heart-portraits/aobuta/sakurajima-mai/mai-ambiguous-02.png",
+    "origin": "https://cdn.jsdelivr.net/gh/zhh115414/campus-romance-media-02@ec7d0844009b65603c3fdb46091b403e1275e57e/images/heart-portraits/aobuta/sakurajima-mai/mai-ambiguous-02.png",
+    "sha256": "5fa50d9d3858797ad2ee224b5f972be264b80c29b497247095f6a3d45d916df0",
+    "bytes": 1772900,
+    "sourceSha256": "5fa50d9d3858797ad2ee224b5f972be264b80c29b497247095f6a3d45d916df0"
+  },
+  {
+    "path": "images/heart-portraits/sakurasou/shiina-mashiro/mashiro-ambiguous-02.png",
+    "origin": "https://cdn.jsdelivr.net/gh/zhh115414/campus-romance-media-02@f3816241b3774e983e934e733c334d08337f6a2c/images/heart-portraits/sakurasou/shiina-mashiro/mashiro-ambiguous-02.png",
+    "sha256": "adf57e701a4bdb365ec07ce14e6f6621d2c4e24365d6265a27ce7644ddd21caa",
+    "bytes": 1209380,
+    "sourceSha256": "adf57e701a4bdb365ec07ce14e6f6621d2c4e24365d6265a27ce7644ddd21caa"
+  },
+  {
+    "path": "images/heart-portraits/oregairu/hiratsuka-shizuka/shizuka-lover-02.png",
+    "origin": "https://cdn.jsdelivr.net/gh/zhh115414/campus-romance-media@1bde151fff1153e1bf2da5d68ef837b1be51fcc3/images/heart-portraits/oregairu/hiratsuka-shizuka/shizuka-lover-02.png",
+    "sha256": "8b7113389ca8376c5f5c34db944e344a6a289391d7d3e05fbb6db781dce1c134",
+    "bytes": 1008164,
+    "sourceSha256": "8b7113389ca8376c5f5c34db944e344a6a289391d7d3e05fbb6db781dce1c134"
+  },
+  {
+    "path": "images/heart-portraits/sakurasou/sengoku-chihiro/chihiro-lover.png",
+    "origin": "https://cdn.jsdelivr.net/gh/zhh115414/campus-romance-media@2520bab4c2fc885f979f824ef0fef99467a1b002/images/heart-portraits/sakurasou/sengoku-chihiro/chihiro-lover.png",
+    "sha256": "fa26c0c8e350ba43fa587674187d37766b464a3c0cf68ac7a8164f1466ed92f3",
+    "bytes": 1144675,
+    "sourceSha256": "fa26c0c8e350ba43fa587674187d37766b464a3c0cf68ac7a8164f1466ed92f3"
+  },
+  {
+    "path": "images/heart-portraits/aobuta/azusagawa-kaede/kaede-lover.png",
+    "origin": "https://cdn.jsdelivr.net/gh/zhh115414/campus-romance-media@3d26c503ee8d03ff53cb7bd2927abaabde7378c5/images/heart-portraits/aobuta/azusagawa-kaede/kaede-lover.png",
+    "sha256": "0f0220abd5d8985ba9b613c1f94acfcd63e2a5e88fc2a9efbd0590cdfa966ec6",
+    "bytes": 1158658,
+    "sourceSha256": "0f0220abd5d8985ba9b613c1f94acfcd63e2a5e88fc2a9efbd0590cdfa966ec6"
+  },
+  {
+    "path": "images/heart-portraits/saekano/kasumigaoka-utaha/utaha-heart-01-bikini.png",
+    "origin": "https://cdn.jsdelivr.net/gh/zhh115414/campus-romance-media@5d3c78eee93ab3571ef5246fe483b2fa14fde410/images/heart-portraits/saekano/kasumigaoka-utaha/utaha-heart-01-bikini.png",
+    "sha256": "99a4622822694e6e4d457defedbf0e365f3be8146cbdd81054d19db7eefcbc9f",
+    "bytes": 889101,
+    "sourceSha256": "99a4622822694e6e4d457defedbf0e365f3be8146cbdd81054d19db7eefcbc9f"
+  },
+  {
+    "path": "images/heart-portraits/oregairu/yukinoshita-yukino/yukino-ambiguous.png",
+    "origin": "https://cdn.jsdelivr.net/gh/zhh115414/campus-romance-media@7376e31ba1589f03af8bd7b5e7b220a6af76b768/images/heart-portraits/oregairu/yukinoshita-yukino/yukino-ambiguous.png",
+    "sha256": "75faf1327c0134a16772a82e91a7e53e3ec8a582beb5ecdfd3b61b39c833ba12",
+    "bytes": 1867320,
+    "sourceSha256": "75faf1327c0134a16772a82e91a7e53e3ec8a582beb5ecdfd3b61b39c833ba12"
+  },
+  {
+    "path": "images/heart-portraits/kaguya/iino-miko/miko-ambiguous.png",
+    "origin": "https://cdn.jsdelivr.net/gh/zhh115414/campus-romance-media@7918f3d44659c429b68183e0c5f993771f406fe5/images/heart-portraits/kaguya/iino-miko/miko-ambiguous.png",
+    "sha256": "49002884e9845f34f83bdb2abf8b056bad9282c5417c0cc3c6db0176ad30e329",
+    "bytes": 1543830,
+    "sourceSha256": "49002884e9845f34f83bdb2abf8b056bad9282c5417c0cc3c6db0176ad30e329"
+  },
+  {
+    "path": "images/heart-portraits/gotoubun/nakano-nino/nino-ambiguous.png",
+    "origin": "https://cdn.jsdelivr.net/gh/zhh115414/campus-romance-media@83cacbf8ee61814a34b13662a5a59c0405d4aa61/images/heart-portraits/gotoubun/nakano-nino/nino-ambiguous.png",
+    "sha256": "82e0e6470c0a188ee70d86f95eeccd3998cefdcfee57ffe810354155ad94ea35",
+    "bytes": 1369858,
+    "sourceSha256": "82e0e6470c0a188ee70d86f95eeccd3998cefdcfee57ffe810354155ad94ea35"
+  },
+  {
+    "path": "images/heart-portraits/kaguya/shirogane-kei/kei-ambiguous.png",
+    "origin": "https://cdn.jsdelivr.net/gh/zhh115414/campus-romance-media@a3ca0a776fddd9072315febf2c8db8d810d93e7c/images/heart-portraits/kaguya/shirogane-kei/kei-ambiguous.png",
+    "sha256": "cb27109ccb70e13b3488730ca996eba2df25b720aa7db596b89d7ed67d5baddb",
+    "bytes": 1874786,
+    "sourceSha256": "cb27109ccb70e13b3488730ca996eba2df25b720aa7db596b89d7ed67d5baddb"
+  },
+  {
+    "path": "images/heart-portraits/gotoubun/uesugi-raiha/raiha-ambiguous.png",
+    "origin": "https://cdn.jsdelivr.net/gh/zhh115414/campus-romance-media@aaf3b2ab56a567ee6a9422479c2f909aae2e9fa2/images/heart-portraits/gotoubun/uesugi-raiha/raiha-ambiguous.png",
+    "sha256": "f27f64e35adf93fe0a3a59840b0cb0487df33b71044f4e3c5e6eada9834ce388",
+    "bytes": 1898141,
+    "sourceSha256": "f27f64e35adf93fe0a3a59840b0cb0487df33b71044f4e3c5e6eada9834ce388"
+  },
+  {
+    "path": "images/heart-portraits/oregairu/isshiki-iroha/iroha-ambiguous.png",
+    "origin": "https://cdn.jsdelivr.net/gh/zhh115414/campus-romance-media@b220f7b31318551adb580ce1dce9e5e3954238bb/images/heart-portraits/oregairu/isshiki-iroha/iroha-ambiguous.png",
+    "sha256": "9045d0d33eee4447699e26505cc1100e7d0f97c09c94bb7ffea5fcad5347b709",
+    "bytes": 1744281,
+    "sourceSha256": "9045d0d33eee4447699e26505cc1100e7d0f97c09c94bb7ffea5fcad5347b709"
+  },
+  {
+    "path": "images/heart-portraits/kaguya/shinomiya-kaguya/kaguya-ambiguous.png",
+    "origin": "https://cdn.jsdelivr.net/gh/zhh115414/campus-romance-media@c92135fad08d84242fe20b6c03b8e526abf30713/images/heart-portraits/kaguya/shinomiya-kaguya/kaguya-ambiguous.png",
+    "sha256": "379a24e2ac876955c02ad49614548c520c674572f0936eef02bf06d08d6a3a19",
+    "bytes": 1819556,
+    "sourceSha256": "379a24e2ac876955c02ad49614548c520c674572f0936eef02bf06d08d6a3a19"
+  },
+  {
+    "path": "images/heart-portraits/oregairu/yukinoshita-yukino/yukino-ambiguous-02.png",
+    "origin": "https://cdn.jsdelivr.net/gh/zhh115414/campus-romance-media@ce79efe3412bcfe65560a8e43a1d28b313ff60ef/images/heart-portraits/oregairu/yukinoshita-yukino/yukino-ambiguous-02.png",
+    "sha256": "88f8e99a5bce53f4e30b9ea2ab957a05f2df81ba0ef31d8f4f9365f11aa0ef20",
+    "bytes": 1836797,
+    "sourceSha256": "88f8e99a5bce53f4e30b9ea2ab957a05f2df81ba0ef31d8f4f9365f11aa0ef20"
+  },
+  {
+    "path": "images/heart-portraits/oregairu/hiratsuka-shizuka/hiratsuka-shizuka-heart-02-lover-unbuttoned.png",
+    "origin": "https://cdn.jsdelivr.net/gh/zhh115414/campus-romance-media@f0911ea7cc810b2350b0099a5e11e990d89a7281/images/heart-portraits/oregairu/hiratsuka-shizuka/hiratsuka-shizuka-heart-02-lover-unbuttoned.png",
+    "sha256": "11f61c9ec3e37bfe72c5f1d1e94fc4941fd6a3dd1027d8026cddacd3bb95fbee",
+    "bytes": 1110201,
+    "sourceSha256": "11f61c9ec3e37bfe72c5f1d1e94fc4941fd6a3dd1027d8026cddacd3bb95fbee"
   }
 ]
