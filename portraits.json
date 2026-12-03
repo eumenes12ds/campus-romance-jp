@@ -3708,5 +3708,12 @@
     "sha256": "11f61c9ec3e37bfe72c5f1d1e94fc4941fd6a3dd1027d8026cddacd3bb95fbee",
     "bytes": 1110201,
     "sourceSha256": "11f61c9ec3e37bfe72c5f1d1e94fc4941fd6a3dd1027d8026cddacd3bb95fbee"
+  },
+  {
+    "path": "images/heart-portraits/oregairu/hiratsuka-shizuka/shizuka-true.png",
+    "origin": "https://cdn.jsdelivr.net/gh/zhh115414/campus-romance-media@4fcb3f64f020181064e3c45764c8a060f26350fd/images/heart-portraits/oregairu/hiratsuka-shizuka/shizuka-true.png",
+    "sha256": "9f75a2355497e3f63debc3b7b44b90c2c14734ccc835deca7e6a9f199ada0852",
+    "bytes": 1380736,
+    "sourceSha256": "9f75a2355497e3f63debc3b7b44b90c2c14734ccc835deca7e6a9f199ada0852"
   }
 ]
